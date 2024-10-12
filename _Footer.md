@@ -1,1 +1,1 @@
-© 2024 DotNetExtensions. All rights reserved. | [GitHub Repository](https://github.com/DotNetExtensions/OAuth20) | [MIT License](LICENSE)
+© 2024 DotNetExtensions. All rights reserved. | [GitHub Repository](https://github.com/DotNetExtensions/OAuth20) | [MIT License](https://github.com/DotNetExtensions/OAuth20/blob/main/LICENSE)
