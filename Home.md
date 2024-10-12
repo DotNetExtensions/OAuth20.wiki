@@ -35,8 +35,8 @@ This wiki serves as the central documentation hub for the **OAuth20** project, o
 
 ## Roadmap and Task List
 
-- **[Roadmap](https://github.com/DotNetExtensions/OAuth20/wiki/Roadmap)**: Planned features and future directions of the project.
-- **[Task List](https://github.com/DotNetExtensions/OAuth20/wiki/Tasklist)**: Current tasks and development priorities.
+- **[Roadmap](https://github.com/DotNetExtensions/OAuth20/blob/main/ROADMAP.md)**: Planned features and future directions of the project.
+- **[Task List](https://github.com/DotNetExtensions/OAuth20/blob/main/TASKLIST.md)**: Current tasks and development priorities.
 
 ## Development
 
@@ -54,7 +54,7 @@ This wiki serves as the central documentation hub for the **OAuth20** project, o
 
 We welcome contributions from the community!
 
-- **[Contributing Guidelines](https://github.com/DotNetExtensions/OAuth20/wiki/Contributing)**: Learn how to contribute to the project.
+- **[Contributing Guidelines](https://github.com/DotNetExtensions/OAuth20/blob/main/CONTRIBUTING.md)**: Learn how to contribute to the project.
 - **[Code of Conduct](https://github.com/DotNetExtensions/OAuth20/blob/main/CODE_OF_CONDUCT.md)**: Our expectations for participant behavior.
 - **[Security Policy](https://github.com/DotNetExtensions/OAuth20/blob/main/SECURITY.md)**: How to report security vulnerabilities.
 
