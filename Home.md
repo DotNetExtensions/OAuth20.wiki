@@ -41,14 +41,14 @@ This wiki serves as the central documentation hub for the **OAuth20** project, o
 ## Development
 
 - **[Development Overview](https://github.com/DotNetExtensions/OAuth20/wiki/Development-Overview)**: Information on the development process and guidelines.
-  - **[GitFlow Workflow](https://github.com/DotNetExtensions/OAuth20/wiki/Development-Gitflow)**: Our branching strategy and workflow for contributing code.
-  - **[Coding Conventions](https://github.com/DotNetExtensions/OAuth20/wiki/Development-Code-Conventions)**: Standards and best practices for code contributions.
+  - **[GitFlow Workflow](https://github.com/DotNetExtensions/OAuth20/blob/main/GITFLOW.md)**: Our branching strategy and workflow for contributing code.
+  - **[Coding Conventions](https://github.com/DotNetExtensions/OAuth20/blob/main/CONVENTIONS.md)**: Standards and best practices for code contributions.
 
 ## GitHub Workflows
 
 - **[GitHub Workflows Overview](https://github.com/DotNetExtensions/OAuth20/wiki/GitHub-Workflows-Overview)**: Overview of our CI/CD processes.
-  - **[CI Workflows](https://github.com/DotNetExtensions/OAuth20/wiki/GitHub-Workflows-CI-Workflows)**: Continuous Integration processes and status.
-  - **[CD Workflows](https://github.com/DotNetExtensions/OAuth20/wiki/GitHub-Workflows-CD-Workflows)**: Continuous Deployment strategies and implementation.
+  - **[CI Workflows](https://github.com/DotNetExtensions/OAuth20/wiki/GitHub-Workflows-CI-Overview)**: Continuous Integration processes and status.
+  - **[CD Workflows](https://github.com/DotNetExtensions/OAuth20/wiki/GitHub-Workflows-CD-Overview)**: Continuous Deployment strategies and implementation.
 
 ## Contributing
 
